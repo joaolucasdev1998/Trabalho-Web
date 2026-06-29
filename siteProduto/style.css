@@ -1,0 +1,52 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+
+.numero1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100px;
+    width: 200px;
+    border: 2px solid black;
+    border-radius: 20px;
+    color: aqua;
+}
+
+.numero2{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100px;
+    width: 200px;
+    border: 2px solid black;
+    border-radius: 20px;
+    color: brown;
+}
+
+#caixa1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.numero1{
+    background-color: darkblue;
+}
+
+.numero2{
+    background-color: darkgoldenrod;
+}
+
+#caixa2{
+    padding: 50px;
+}
+oiu
+
+
+
+
+

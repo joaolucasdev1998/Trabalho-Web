@@ -1,0 +1,37 @@
+*{
+    margin:0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    height: 100vh;
+    background-color:white;
+    background-image: url(ilustration.avif);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+nav{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+    gap: 20px;
+}
+
+h1{
+    display: flex;
+    justify-content: flex-start;
+    margin-left: 40px;
+    color:aliceblue;
+}
+
+h3{
+    display: flex;
+    justify-content: flex-start;
+    margin-left: 40px;
+    color: aliceblue;
+
+
+}

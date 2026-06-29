@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Troca Cor</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>Troca - Cor</h1>
+    <button onclick="TrocaCor('yellow')">Amarelo</button>
+    <button onclick="TrocaCor('red')">Vermelho</button>
+    <button onclick="TrocaCor('blue')">Azul</button>
+    <button onclick="TrocaCor('orange')">Laranja</button>
+    <button onclick="TrocaCor('green')">Verde</button>
+    <button onclick="TrocaCor('violet')">Roxo</button>
+    <button onclick="CorAleatoria()">Cor Aleatória</button>
+    <br>
+    <input placeholder="Nome da cor ou #HEX" type="text" class="input-cl">
+    <button onclick="AplicaCor()">Aplicar Cor</button>
+    <input type="color" onchange="TrocaCor(this.value)">
+    <label>
+      Escolher Imagem
+      <input  type="file"  accept="image/*" onchange="Trocarimagem(this.files[0])">
+    </label>
+    </main>
+</body>
+<script src="script.js"></script>
+</html>
